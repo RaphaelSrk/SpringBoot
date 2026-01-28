@@ -1,0 +1,101 @@
+### Hello
+GET http://localhost:8080/hello
+
+### Alle User
+GET http://localhost:8080/users
+
+### Anzahl der user bestimmen
+GET http://localhost:8080/users/count
+
+### User erstellen
+POST http://localhost:8080/users
+Content-Type: application/json
+
+{
+  "name": "Mia",
+  "email": "mia@example.com"
+}
+### Anzahl der user bestimmen
+GET http://localhost:8080/users/count
+
+
+### Product erstellen
+
+
+POST http://localhost:8080/products
+Content-Type: application/json
+
+{
+"name": "Milch",
+"price": 12
+}
+
+### Product nach ID suchen
+
+GET http://localhost:8080/products/1
+
+
+
+### User erstellen (damit du eine echte ID bekommst)
+POST http://localhost:8080/users
+Content-Type: application/json
+
+{
+  "name": "Mia",
+  "email": "mia@example.com"
+}
+
+### User by Id (ersetze 1 durch die ID aus der POST-Antwort)
+GET http://localhost:8080/users/1
+
+### User by Id (nicht existierend -> 404)
+GET http://localhost:8080/users/999999
+
+### User löschen (ersetze 1 durch eine echte ID)
+DELETE http://localhost:8080/users/1
+
+### Nach dem Löschen: sollte 404 liefern
+GET http://localhost:8080/users/9
+
+### Löschen einer nicht existierenden ID -> 404
+DELETE http://localhost:8080/users/999999
+
+
+### Produkt erstellen, dammit eine echte ip
+POST http://localhost:8080/products
+Content-Type: application/json
+
+{
+  "name": "Pfanne",
+  "price": 12
+}
+
+
+### Product by Id (ersetze 1 durch die ID aus der POST-Antwort)
+GET http://localhost:8080/products
+
+### User by Id (nicht existierend -> 404)
+GET http://localhost:8080/products/999999
+
+
+### Products löschen (ersetze 1 durch eine echte ID)
+DELETE http://localhost:8080/products
+
+### Nach dem Löschen: sollte 404 liefern
+GET http://localhost:8080/products/90
+
+
+### Count ausprobieren
+
+GET http://localhost:8080/products/count
+
+### try to find all products from one category
+
+GET http://localhost:8080/products?categoryId=11
+
+
+
+
+
+
+

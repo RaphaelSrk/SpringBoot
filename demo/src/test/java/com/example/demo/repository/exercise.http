@@ -1,0 +1,64 @@
+
+
+
+
+PUT https://requestly.edunet.io/items/1545
+Content-Type: application/json
+
+{
+  "name": "New Item",
+  "description": "A new item",
+  "quantity": 676767676767
+}
+
+
+###
+
+PATCH https://requestly.edunet.io/items/1545
+Content-Type: application/json
+
+{
+  "name": "Krister"
+
+}
+
+###
+
+DELETE https://requestly.edunet.io/items/1545
+
+
+
+###
+
+GET https://requestly.edunet.io/basic-auth/user/passwd
+Authorization: Basic dXNlcjpwYXNzd2Q=
+
+
+###
+
+
+GET https://requestly.edunet.io/planets?limit=5
+X-API-Key: dummy-api-key-12345
+
+###
+
+GET https://requestly.edunet.io/bearer/testuser
+Authorization: Bearer any-token-here
+
+
+
+
+###
+
+
+POST https://requestly.edunet.io/jwt/login?username=testuser&password=testpass
+
+
+###
+
+GET https://requestly.edunet.io/status/444
+
+###
+# @no-redirect
+
+GET https://requestly.edunet.io/redirect
